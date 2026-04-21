@@ -4,7 +4,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - **Language:** Python 3.x
 - **Libraries:** Pandas, NumPy, Scikit-learn
 - **Visualization:** Matplotlib, Seaborn
@@ -39,7 +39,7 @@ failures — past failures may negatively affect performance
 
 ---
 
-## 🔍 Key Insights from EDA
+## Key Insights from EDA
 - **The "Academic Signal":** G1 and G2 grades have a massive correlation with the final grade (r > 0.8).
 - **Outliers:** A spike at `G3 = 0` indicates students who missed the final exam or failed significantly.
 - **Socio-economics:** Students whose parents have higher education (Level 4) tend to perform better.
@@ -47,7 +47,7 @@ failures — past failures may negatively affect performance
 
 ---
 
-## 🏗 Feature Engineering
+## Feature Engineering
 To improve model stability and reduce noise, we implemented:
 1. **Alcohol Index (`alc_total`):** Combined workday and weekend alcohol consumption.
 2. **Parental Education Average (`parent_edu_avg`):** Merged Mother's and Father's education levels.
@@ -57,7 +57,7 @@ To improve model stability and reduce noise, we implemented:
 
 ---
 
-## 📈 Model Performance
+## Model Performance
 We compared three models using RMSE, MAE, and $R^2$ metrics.
 
 | Model | RMSE | MAE | $R^2$ (Test) |
@@ -71,14 +71,14 @@ Linear Regression proved to be the most stable model with a **CV Mean $R^2$ of 0
 
 ---
 
-## 💡 Lessons Learned
+## Lessons Learned
 - **Simplicity Wins:** For small datasets, complex models like KNN or deep Trees can "cram" (overfit) data. Linear Regression provided the best generalization.
 - **Academic Context:** Socio-demographic factors alone provide an $R^2$ of only ~0.20. Real predictive power lies in the combination of lifestyle and prior academic results (G1/G2).
 - **Data Integrity:** Keeping "Zero" grades was essential for a realistic model, even though it made the RMSE higher.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 1. Clone the repository:
    ```bash
    git clone [https://github.com/your-username/student-performance-prediction.git](https://github.com/your-username/student-performance-prediction.git)
